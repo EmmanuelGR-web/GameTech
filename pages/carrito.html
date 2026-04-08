@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Carrito - GameTech</title>
+    <link rel="stylesheet" href="../css/principal.css" />
+    <link rel="stylesheet" href="../css/carrito.css" />
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="contenedor-logo">
+            <img src="/img/logo.png" alt="logo"> 
+        </div>
+        <ul class="nav-links">
+            <li><a href="principal.html">INICIO</a></li>
+            <li><a href="productos.html">PRODUCTOS</a></li>
+            <li id="nav-link-carrito"><a href="carrito.html">CARRITO</a></li>
+        </ul>
+        <button id="logout-btn" class="logout-btn">CERRAR SESIÓN</button>
+    </nav>
+</header>
+
+<main class="content">
+    <h2>Carrito de Compras</h2>
+
+    <div class="cart-container">
+
+        <div class="cart-item" id="item-1">
+            <img src="/img/auriculares.jpeg" alt="AURICULARES">
+            <span class="nombre">AURICULARES</span>
+            <span class="precio">Precio: $0.00</span>
+            
+            <label>Cantidad:</label>
+            <div class="quantity-controls">
+                <input type="number" min="0" value="0" id="cantidad-input-1" onchange="actualizarCantidadCarrito(1, this.value)">
+            </div>
+            
+            <div class="action-buttons-item">
+                <button onclick="cambiarCantidad(1, 1)" class="btn-item-action btn-add-unit">AGREGAR (+1)</button> 
+                
+                <button onclick="eliminarProductoCarrito(1)" class="btn-item-action btn-delete-all">ELIMINAR PRODUCTO</button>
+            </div>
+        </div>
+
+        <div class="cart-item" id="item-2">
+            <img src="/img/teclado.jpeg" alt="TECLADO">
+            <span class="nombre">TECLADO</span>
+            <span class="precio">Precio: $0.00</span>
+            
+            <label>Cantidad:</label>
+            <div class="quantity-controls">
+                <input type="number" min="0" value="0" id="cantidad-input-2" onchange="actualizarCantidadCarrito(2, this.value)">
+            </div>
+            
+            <div class="action-buttons-item">
+                <button onclick="cambiarCantidad(2, 1)" class="btn-item-action btn-add-unit">AGREGAR (+1)</button> 
+                <button onclick="eliminarProductoCarrito(2)" class="btn-item-action btn-delete-all">ELIMINAR PRODUCTO</button>
+            </div>
+        </div>
+
+        <div class="cart-item" id="item-3">
+            <img src="/img/mouse_i.jpeg" alt="MOUSE">
+            <span class="nombre">MOUSE</span>
+            <span class="precio">Precio: $0.00</span>
+            
+            <label>Cantidad:</label>
+            <div class="quantity-controls">
+                <input type="number" min="0" value="0" id="cantidad-input-3" onchange="actualizarCantidadCarrito(3, this.value)">
+            </div>
+            
+            <div class="action-buttons-item">
+                <button onclick="cambiarCantidad(3, 1)" class="btn-item-action btn-add-unit">AGREGAR (+1)</button> 
+                <button onclick="eliminarProductoCarrito(3)" class="btn-item-action btn-delete-all">ELIMINAR PRODUCTO</button>
+            </div>
+        </div>
+
+        <div class="cart-item" id="item-4">
+            <img src="/img/silla.jpg" alt="SILLA">
+            <span class="nombre">SILLA</span>
+            <span class="precio">Precio: $0.00</span>
+            
+            <label>Cantidad:</label>
+            <div class="quantity-controls">
+                <input type="number" min="0" value="0" id="cantidad-input-4" onchange="actualizarCantidadCarrito(4, this.value)">
+            </div>
+            
+            <div class="action-buttons-item">
+                <button onclick="cambiarCantidad(4, 1)" class="btn-item-action btn-add-unit">AGREGAR (+1)</button> 
+                <button onclick="eliminarProductoCarrito(4)" class="btn-item-action btn-delete-all">ELIMINAR PRODUCTO</button>
+            </div>
+        </div>
+
+    </div>
+
+   <div id="total-compras">Total de Compras: $0.00</div>
+
+<button id="btn-comprar" class="buy-button">COMPRAR</button>
+
+    <div id="modalCompra" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h3>Resumen de Compra</h3>
+            <div id="detalle-compra"></div>
+            <button id="cerrarModal" class="btn-crud">Aceptar</button>
+        </div>
+    </div>
+</main>
+
+<!-------- footer -->
+ <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-links">
+            <a href="principal.html">INICIO</a>
+            <span class="separator">|</span>
+            <a href="productos.html">PRODUCTOS</a>
+            <span class="separator">|</span>
+            <a href="carrito.html">CARRITO</a>
+        </div>
+        
+        <p class="footer-info">
+            &copy; 2025 GameTech. Todos los derechos reservados. | Parcial N°2
+        </p>
+    </div>
+</footer>
+<script src="../js/carrito.js"></script>
+<script src="/js/nav.js"></script>
+</body>
+</html>

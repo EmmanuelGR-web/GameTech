@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos - GameTech</title>
+    <link rel="stylesheet" href="/css/productos.css">
+    <link rel="stylesheet" href="/css/principal.css">
+</head>
+<body>
+<header>
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar">
+        <div class="contenedor-logo">
+            <img src="/img/logo.png" alt="logo"> 
+        </div>
+        <ul class="nav-links">
+            <li><a href="principal.html">INICIO</a></li>
+            <li><a href="productos.html">PRODUCTOS</a></li>
+            <li id="nav-link-carrito"><a href="carrito.html">CARRITO</a></li>
+        </ul>
+        <button id="logout-btn" class="logout-btn">CERRAR SESIÓN</button>
+    </nav>
+
+    <main class="content">
+        <h1 class="titulo">Catálogo de Productos</h1>
+<button id="agregarProducto" style="background-color: #28a745; color: white; border: none; padding: 10px; cursor: pointer; margin-bottom: 20px;">
+    ➕ Agregar Nuevo Producto
+</button>
+        <div class="productos-container">
+
+            <!-- Producto 1 -->
+            <div class="producto-box" id="producto-1">
+                <img src="/img/auriculares.jpeg" alt="Auriculares" class="producto-img">
+                <h2 class="nombre">AURICULARES</h2>
+                <p class="descripcion">Ideal para potenciar tu rendimiento académico.</p>
+                <p class="precio" data-precio="1500">$1500</p>
+                <input type="number" class="cantidad" value="1" min="1">
+                <button class="btn-agregar" data-id="1" data-nombre="Auriculares" data-precio="1500">Agregar al carrito</button>
+
+                <div class="crud-buttons admin-only">
+                    <button class="btn-crud edit-btn" data-id="1">Editar</button>
+                    <button class="btn-crud delete-btn" data-id="1">Eliminar</button>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="producto-box" id="producto-2">
+                <img src="/img/teclado.jpeg" alt="Teclado" class="producto-img">
+                <h2 class="nombre">TECLADO</h2>
+                <p class="descripcion">Perfecto para los amantes de la lógica y el cálculo.</p>
+                <p class="precio" data-precio="2300">$2300</p>
+                <input type="number" class="cantidad" value="1" min="1">
+                <button class="btn-agregar" data-id="2" data-nombre="Teclado" data-precio="2300">Agregar al carrito</button>
+
+                <div class="crud-buttons admin-only">
+                    <button class="btn-crud edit-btn" data-id="2">Editar</button>
+                    <button class="btn-crud delete-btn" data-id="2">Eliminar</button>
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="producto-box" id="producto-3">
+                <img src="/img/mouse_i.jpeg" alt="Mouse" class="producto-img">
+                <h2 class="nombre">MOUSE</h2>
+                <p class="descripcion">La herramienta ideal para mejorar tus habilidades.</p>
+                <p class="precio" data-precio="1900">$1900</p>
+                <input type="number" class="cantidad" value="1" min="1">
+                <button class="btn-agregar" data-id="3" data-nombre="Mouse" data-precio="1900">Agregar al carrito</button>
+
+                <div class="crud-buttons admin-only">
+                    <button class="btn-crud edit-btn" data-id="3">Editar</button>
+                    <button class="btn-crud delete-btn" data-id="3">Eliminar</button>
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="producto-box" id="producto-4">
+                <img src="/img/silla.jpg" alt="Silla" class="producto-img">
+                <h2 class="nombre">SILLA</h2>
+                <p class="descripcion">Un clásico de Mathion, con resultados comprobados.</p>
+                <p class="precio" data-precio="2600">$2600</p>
+                <input type="number" class="cantidad" value="1" min="1">
+                <button class="btn-agregar" data-id="4" data-nombre="Silla" data-precio="2600">Agregar al carrito</button>
+
+                <div class="crud-buttons admin-only">
+                    <button class="btn-crud edit-btn" data-id="4">Editar</button>
+                    <button class="btn-crud delete-btn" data-id="4">Eliminar</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+<!-------- footer -->
+ <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-links">
+            <a href="principal.html">INICIO</a>
+            <span class="separator">|</span>
+            <a href="productos.html">PRODUCTOS</a>
+            <span class="separator">|</span>
+            <a href="carrito.html">CARRITO</a>
+        </div>
+        
+        <p class="footer-info">
+            &copy; 2025 GameTech. Todos los derechos reservados. | Parcial N°2
+        </p>
+    </div>
+</footer>
+    <script src="/js/productos.js"></script>
+    <script src="/js/nav.js"></script>
+</body>
+</html>
